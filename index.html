@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokedex</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <h1>Pokédex</h1>
+
+    <div class="filter-container">
+
+        <input type="text" id="search" placeholder="Search Pokémon by name...">
+
+        <div class="type-dropdown">
+            <div class="type-display" id="typeDisplay">
+                <span>Select Types</span>
+                <span class="arrow">▾</span>
+            </div>
+
+            <div class="type-menu">
+                <label class="type fire"><input type="checkbox" value="fire"> 🔥 Fire</label>
+                <label class="type water"><input type="checkbox" value="water"> 💧 Water</label>
+                <label class="type grass"><input type="checkbox" value="grass"> 🍃 Grass</label>
+                <label class="type electric"><input type="checkbox" value="electric"> ⚡ Electric</label>
+                <label class="type ice"><input type="checkbox" value="ice"> ❄ Ice</label>
+                <label class="type fighting"><input type="checkbox" value="fighting"> 🥊 Fighting</label>
+                <label class="type poison"><input type="checkbox" value="poison"> ☠ Poison</label>
+                <label class="type ground"><input type="checkbox" value="ground"> 🌍 Ground</label>
+                <label class="type flying"><input type="checkbox" value="flying"> 🕊 Flying</label>
+                <label class="type psychic"><input type="checkbox" value="psychic"> 🔮 Psychic</label>
+                <label class="type bug"><input type="checkbox" value="bug"> 🐞 Bug</label>
+                <label class="type rock"><input type="checkbox" value="rock"> 🪨 Rock</label>
+                <label class="type ghost"><input type="checkbox" value="ghost"> 👻 Ghost</label>
+                <label class="type dark"><input type="checkbox" value="dark"> 🌑 Dark</label>
+                <label class="type dragon"><input type="checkbox" value="dragon"> 🐉 Dragon</label>
+                <label class="type steel"><input type="checkbox" value="steel"> ⚙ Steel</label>
+                <label class="type fairy"><input type="checkbox" value="fairy"> ✨ Fairy</label>
+                <label class="type normal"><input type="checkbox" value="normal"> ⚪ Normal</label>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="poke-container" id="poke-container"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
